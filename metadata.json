@@ -1,0 +1,6 @@
+{
+  "name": "Oakstone Consultancy",
+  "description": "Boutique private-client mortgage advisory and financial services consultancy based in Dubai, UAE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

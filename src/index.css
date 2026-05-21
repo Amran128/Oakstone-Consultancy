@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  --color-brand-emerald-deep: #1A1A1A; /* Solid Dark Minimalist Charcoal */
+  --color-brand-emerald-mid: #4D4D4D;  /* Refined Slate Charcoal */
+  --color-brand-ivory: #FDFDFD;        /* Pristine Minimalism Canvas White */
+  --color-brand-linen: #F5F5F5;        /* Soft Minimalist Neutral Light Gray */
+  --color-brand-charcoal: #111111;     /* Rich Black for crisp typography */
+  --color-brand-warmgrey: #999999;     /* Soft neutral gray for labels & tracking elements */
+
+  --font-serif: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-brand-ivory);
+    color: var(--color-brand-charcoal);
+    font-family: var(--font-sans);
+    letter-spacing: -0.01em;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif);
+    color: var(--color-brand-charcoal);
+  }
+}
+
+/* Luxury transitions & premium details */
+.premium-gradient-overlay {
+  background: linear-gradient(90deg, #1A1A1A 10%, rgba(26, 26, 26, 0.8) 45%, rgba(26, 26, 26, 0) 100%);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: var(--color-brand-ivory);
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--color-brand-emerald-mid);
+  border-radius: 3px;
+}
+
